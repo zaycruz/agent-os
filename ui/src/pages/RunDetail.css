@@ -1,0 +1,354 @@
+.run-detail {
+  max-width: 1200px;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.back-link {
+  font-size: 13px;
+  color: var(--text-muted);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.back-link:hover {
+  color: var(--accent-secondary);
+}
+
+.detail-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.run-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.meta-divider {
+  color: var(--border-color);
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-danger {
+  background: var(--error);
+  color: white;
+  border: none;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.agents-section h2,
+.events-section h2 {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.agents-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.agent-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px;
+}
+
+.agent-name {
+  font-weight: 500;
+}
+
+.events-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.connection-status {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.connection-status.connected {
+  background: rgba(34, 197, 94, 0.2);
+  color: var(--success);
+}
+
+.connection-status.disconnected {
+  background: rgba(107, 114, 128, 0.2);
+  color: var(--text-muted);
+}
+
+.events-log {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.empty-events {
+  padding: 32px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.event-item {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.event-item:last-child {
+  border-bottom: none;
+}
+
+.event-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.event-type {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+}
+
+.event-run_started .event-type,
+.event-run_completed .event-type {
+  background: rgba(34, 197, 94, 0.2);
+  color: var(--success);
+}
+
+.event-run_failed .event-type,
+.event-error .event-type {
+  background: rgba(239, 68, 68, 0.2);
+  color: var(--error);
+}
+
+.event-agent_message .event-type {
+  background: rgba(59, 130, 246, 0.2);
+  color: var(--info);
+}
+
+.event-tool_use .event-type,
+.event-tool_result .event-type {
+  background: rgba(168, 85, 247, 0.2);
+  color: var(--accent-secondary);
+}
+
+.event-agent {
+  font-size: 12px;
+  color: var(--accent-secondary);
+}
+
+.event-time {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+
+.event-payload {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.summary-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.summary-section h2 {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.summary-content {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.not-found {
+  text-align: center;
+  padding: 64px;
+}
+
+.not-found h2 {
+  margin-bottom: 16px;
+}
+
+/* Pull Requests Section */
+.pull-requests-section {
+  margin-top: 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.pull-requests-section h2 {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.pr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pr-card {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  transition: border-color 0.2s;
+}
+
+.pr-card:hover {
+  border-color: var(--accent-primary);
+}
+
+.pr-card.pr-merged {
+  border-left: 3px solid var(--success);
+}
+
+.pr-card.pr-open {
+  border-left: 3px solid var(--info);
+}
+
+.pr-card.pr-closed {
+  border-left: 3px solid var(--text-muted);
+}
+
+.pr-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.pr-status-badge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.pr-status-badge.merged {
+  background: rgba(34, 197, 94, 0.2);
+  color: var(--success);
+}
+
+.pr-status-badge.open {
+  background: rgba(59, 130, 246, 0.2);
+  color: var(--info);
+}
+
+.pr-status-badge.closed {
+  background: rgba(107, 114, 128, 0.2);
+  color: var(--text-muted);
+}
+
+.pr-link {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  text-decoration: none;
+}
+
+.pr-link:hover {
+  text-decoration: underline;
+}
+
+.pr-title {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.pr-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.pr-agent {
+  color: var(--accent-secondary);
+}
+
+.pr-repo {
+  font-family: var(--font-mono);
+}
+
+.pr-branch {
+  font-family: var(--font-mono);
+  background: var(--bg-secondary);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+}
+
+.pr-merged-at {
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--success);
+}
+

@@ -1,0 +1,330 @@
+.settings-page {
+  max-width: 800px;
+}
+
+.settings-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.settings-section h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.section-desc {
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.github-connected {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.user-name {
+  font-weight: 500;
+}
+
+.user-login {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.btn-danger-outline {
+  background: transparent;
+  color: var(--error);
+  border: 1px solid var(--error);
+}
+
+.btn-danger-outline:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.token-form {
+  max-width: 500px;
+}
+
+.form-hint {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.form-hint a {
+  color: var(--accent-secondary);
+}
+
+.form-hint code {
+  background: var(--bg-tertiary);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+}
+
+.token-help {
+  margin-top: 12px;
+  padding: 12px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--accent-primary);
+}
+
+.token-help .form-hint {
+  margin: 0;
+}
+
+.token-help .form-hint:not(:last-child) {
+  margin-bottom: 8px;
+}
+
+.token-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent-primary) !important;
+  font-weight: 500;
+}
+
+.token-link:hover {
+  text-decoration: underline;
+}
+
+.form-success {
+  color: var(--success);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+/* API Keys */
+.api-keys-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.api-key-item {
+  padding: 16px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+}
+
+.api-key-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.api-key-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.api-key-name {
+  font-weight: 600;
+}
+
+.required-badge {
+  font-size: 10px;
+  padding: 2px 6px;
+  background: rgba(239, 68, 68, 0.2);
+  color: var(--error);
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-indicator {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.status-indicator.configured {
+  background: rgba(34, 197, 94, 0.2);
+  color: var(--success);
+}
+
+.status-indicator.missing {
+  background: rgba(107, 114, 128, 0.2);
+  color: var(--text-muted);
+}
+
+.api-key-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-small {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-primary);
+  color: white;
+  border: none;
+}
+
+.btn-small:hover {
+  background: var(--accent-secondary);
+}
+
+.btn-small:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-small.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.btn-small.btn-ghost:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.api-key-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.test-result {
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  margin-top: 8px;
+}
+
+.test-result.success {
+  background: rgba(34, 197, 94, 0.1);
+  color: var(--success);
+}
+
+.test-result.error {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--error);
+}
+
+.api-key-form {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.api-key-form input {
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: 14px;
+  font-family: var(--font-mono);
+  margin-bottom: 12px;
+}
+
+.api-key-form input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.api-key-form .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.api-key-form .form-error {
+  margin-bottom: 12px;
+}
+
+.api-key-meta {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.docker-status {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+}
+
+.docker-status.available .status-icon {
+  color: var(--success);
+}
+
+.docker-status.unavailable .status-icon {
+  color: var(--error);
+}
+
+.status-icon {
+  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+  border-radius: 50%;
+}
+
+.status-title {
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.status-message {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.env-info {
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  padding: 4px 0;
+}
+
+.env-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 16px;
+}
+
+.env-row:not(:last-child) {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.env-label {
+  color: var(--text-secondary);
+}
+
+.env-value {
+  color: var(--text-primary);
+}
+
